@@ -1,0 +1,27 @@
+{
+  "name": "inventario-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "mobile/app.tsx",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "expo": "^58.1.1",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.1",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/react": "~19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
